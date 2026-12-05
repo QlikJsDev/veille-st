@@ -2,19 +2,6 @@
   "runs": [
     {
       "model": "claude-haiku-4-5",
-      "input_tokens": 8368,
-      "output_tokens": 2754,
-      "cost_usd": 0.02214,
-      "articles_scored": 402,
-      "articles_new": 236,
-      "articles_from_cache": 166,
-      "articles_kept": 75,
-      "price_input_per_m": 1.0,
-      "price_output_per_m": 5.0,
-      "timestamp": "2026-10-05T12:01:47.752103+00:00"
-    },
-    {
-      "model": "claude-haiku-4-5",
       "input_tokens": 14589,
       "output_tokens": 5476,
       "cost_usd": 0.04197,
@@ -779,6 +766,19 @@
       "price_input_per_m": 1.0,
       "price_output_per_m": 5.0,
       "timestamp": "2026-12-04T05:42:51.842634+00:00"
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0,
+      "articles_scored": 401,
+      "articles_new": 401,
+      "articles_from_cache": 0,
+      "articles_kept": 0,
+      "price_input_per_m": 1.0,
+      "price_output_per_m": 5.0,
+      "timestamp": "2026-12-05T13:59:24.690755+00:00"
     }
   ]
 }
